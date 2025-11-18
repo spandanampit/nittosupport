@@ -21,13 +21,16 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
+
+define('WP_ALLOW_MULTISITE', true);
+
 define('DB_NAME', 'nittosupport');
 
 /** Database username */
-define('DB_USER', 'admin');
+define('DB_USER', 'ankur');
 
 /** Database password */
-define('DB_PASSWORD', 'proparnadas');
+define('DB_PASSWORD', 'Ankur@123');
 
 /** Database hostname */
 define('DB_HOST', 'localhost');
@@ -58,6 +61,13 @@ define('SECURE_AUTH_SALT', 'u6@,dG|^x#Ioy{5#0,_Zr@1 :V 6:3=xP_QNYa|;7:/ PHFHtC/1
 define('LOGGED_IN_SALT',   'ojVs1l|)`TmerD1*/;8oj%@Mz]xE2)Q!:~)J/@l[@4&M^(AF<l<mg`r`j*#~#Kxr');
 define('NONCE_SALT',       'UD,8k,JMC2+,b]UAZlTXR@N[b4RC?@h`lRe! p7lj-hgjr{Fijwm#bc,fRDSizOw');
 
+define('MULTISITE', true);
+define('SUBDOMAIN_INSTALL', false);
+define('DOMAIN_CURRENT_SITE', 'localhost');
+define('PATH_CURRENT_SITE', '/nittosupport/');
+define('SITE_ID_CURRENT_SITE', 1);
+define('BLOG_ID_CURRENT_SITE', 1);
+
 /**#@-*/
 
 /**
@@ -86,10 +96,13 @@ $table_prefix = 'wpntts_';
  *
  * @link https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/
  */
+error_reporting(E_ALL & ~E_DEPRECATED & ~E_NOTICE);
 define('WP_DEBUG', true);
 define('WP_DEBUG_LOG', true);
 define('WP_DEBUG_DISPLAY', false);
 define('TITLE', 'Welcome to Nitto Support Site');
+
+define('FS_METHOD', 'direct');
 
 /* Add any custom values between this line and the "stop editing" line. */
 

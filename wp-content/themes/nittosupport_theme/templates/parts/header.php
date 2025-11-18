@@ -11,6 +11,14 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 <link href="<?php echo CSS_URL ?>/bootstrap.css" rel="stylesheet">
 <link href="<?php echo CSS_URL ?>/global-style.css" rel="stylesheet">
+<link href="<?php echo get_template_directory_uri() . '/assets/css/media-queries.css' ?>" rel="stylesheet" type="text/css">
+<!-- bootstrap select CSS -->
+<link rel="stylesheet" type="text/css" href="<?php echo get_template_directory_uri() . '/assets/css/bootstrap-select.min.css' ?>">
+<!-- Custom css for listing page  -->
+<link href="<?php echo get_template_directory_uri() . '/assets/css/jquery.scrolling-tabs.css' ?>" rel="stylesheet">
+<!-- Custom css for listing page  -->
+<link href="<?php echo get_template_directory_uri() . '/assets/css/custom.css' ?>" rel="stylesheet">
+<link rel="icon" href="https://nittosupport.ca/admin_theme/images/favicon.ico" type="image/x-icon">
 
 <body>
     <header class="headerWide">
@@ -31,9 +39,20 @@
                         </div>
 
                         <div class="collapse navbar-collapse" id="example-navbar-collapse">
+                            <?php
+                            wp_nav_menu([
+                                'theme_location' => 'header_menu',
+                                'container'      => false,
+                                'menu_class'     => 'nav navbar-nav',
+                                'fallback_cb'    => false,
+                                'walker'         => new Custom_Walker_Nav_Menu(),
+                            ]);
+                            ?>
                             <ul class="nav navbar-nav">
-                                <li><a href="javascript:void(0)" data-content="fr" class="lang">Français</a></li>
-
+                                <li>
+                                    <?php $logout_url = wp_logout_url();   ?>
+                                    <a href="<?php echo $logout_url;    ?>"><img src="https://toyosupport.ca/wp-content/uploads/2024/04/Logout-button-blk.png" alt="Logout" title="Logout" style="width:24px;"></a>
+                                </li>
                             </ul>
                         </div>
 

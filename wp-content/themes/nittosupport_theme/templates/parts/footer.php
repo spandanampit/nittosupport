@@ -25,3 +25,9 @@
 <!-- Script for custom select -->
 <script src="https://nittosupport.ca/assets/js/customSelect.js"></script>
 <script src="https://nittosupport.ca/assets/js/custom-script.js"></script>
+
+<?php wp_footer(); ?>
+
+</body>
+
+</html>
