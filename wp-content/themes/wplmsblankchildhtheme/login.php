@@ -8,10 +8,6 @@
 get_header('header.php');
 ?>
 
-<section id="myCarousel" class="carousel">
-    <?php echo do_shortcode('[metaslider id="90"]'); ?>
-</section>
-
 
 <section class="container">
     <div class="content loginContent">
@@ -21,12 +17,12 @@ get_header('header.php');
                 <div class="col-sm-6 paddLFT60">
                     <h2>Login</h2>
                     <div class="error loginerror"></div>
-                    <form id="Loginfrm" 
-                        name="Loginfrm" 
-                        class="Loginfrm mailIcon" 
-                        role="form" 
-                        autocomplete="off" 
-                        action="<?php echo esc_url(admin_url('admin-post.php')); ?>" 
+                    <form id="Loginfrm"
+                        name="Loginfrm"
+                        class="Loginfrm mailIcon"
+                        role="form"
+                        autocomplete="off"
+                        action="<?php echo esc_url(admin_url('admin-post.php')); ?>"
                         method="post"
                         novalidate="novalidate">
 
@@ -82,7 +78,7 @@ get_header('header.php');
             <h2></?php echo BOTTOM_BODY_HEADING; ?></h2>
             <p><//?php echo BOTTOM_BODY_TEXT; ?></p>
         </div> -->
- 
+
         <!--Paragraph text end-->
     </div>
 </section>

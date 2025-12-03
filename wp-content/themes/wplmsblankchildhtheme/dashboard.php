@@ -169,7 +169,7 @@ if (!isset($permissions[$user_role])) {
                             <li>
                                 <div class="dash-items"
                                     style="background-image: url('https://nittosupport.ca/assets/uploads/dashboardmenustyle_images/1547574353_Training_icon.jpg');">
-                                    <a href="https://nittosupport.ca/training">
+                                    <a href="<?php echo home_url() . '/training-program' ?>">
                                         <h5>Training program</h5>
                                         <p>Learn take the test gets the rewards!</p>
                                     </a>

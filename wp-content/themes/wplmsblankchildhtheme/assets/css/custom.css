@@ -11,3 +11,32 @@
 .dropdown-menu{
     position: absolute !important;
 }
+
+.course-cat-heading {
+    margin-bottom: 40px;
+}   
+
+.course-cate a:after {
+    content: "";
+    width: 45px;
+    height: 45px;
+    background-color: #ffffff;
+    position: absolute;
+    right: 19px;
+    top: 23px;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.course-cate{
+    background-color: #880b17;
+    border-radius: 45px;
+    padding: 14px;
+    margin-top: 20px;
+}
+
+.course-cate a {
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+}

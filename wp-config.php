@@ -22,6 +22,8 @@
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
 
+define('WP_CACHE', true);
+define( 'WPCACHEHOME', '/var/www/html/nittosupport/wp-content/plugins/wp-super-cache/' );
 define('WP_ALLOW_MULTISITE', true);
 
 define('DB_NAME', 'nittosupport');
